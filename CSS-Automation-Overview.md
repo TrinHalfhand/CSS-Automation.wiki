@@ -1,0 +1,4 @@
+The purpose of this project is an experiment to see how far can I take something as simple as a checkers game and not use any JavaScript. 
+
+## What I've Learned So Far
+The tool options involving HTML and CSS have vastly expanded. I can dynamically generate a checkerboard and rotate it 90 degrees each time the checkbox is checked/unchecked. However, the difficult part now is placing an image onto this checkboard so that it rotates with the entire surface. In looking up information on this subject I've found the instant go to for all of this is JavaScript which is great but I'm looking to be understand what HTML and CSS can really do on their own. My interest in this had waned till a coder had found a way to do a two way chat using no JavaScript.
